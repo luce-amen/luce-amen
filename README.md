@@ -2,7 +2,7 @@
  
  <td align="center">
 
-   [lucepage](https://luceamen.straw.page/) . [lucebook](https://luce.atabook.org/) . [luce.cc](https://pronouns.cc/@luce-amen)
+   [lucepage](https://luceamen.straw.page/) . [lucebook](https://luce.atabook.org/) . [luce.cc](https://pronouns.cc/@luce-amen) ![](https://komarev.com/ghpvc/?luce-amen&base=7777777&abbreviated=true&style=for-the-badge&color=yellow)
    
    </td>
 
