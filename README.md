@@ -1,4 +1,10 @@
 
+ 
+ <td align="center">
+
+   [lucepage](https://luceamen.straw.page/) . [lucebook](https://luce.atabook.org/) . [luce.cc](https://pronouns.cc/@luce-amen)
+   
+   </td>
 
 <table>
 
